@@ -46,7 +46,7 @@ Na kraju smo se odlučili za Vodopadni model, jer za ovu veličinu projekta svak
 ## 3. Planirane aktivnosti
 Za planiranje slijeda aktivnosti nismo previše razmišljali o alatu već smo uzeli Excel koji je ugrađen u Microsoft Office. Unutra će biti navedene sve potrebne aktivnosti i njihove podaktivnosti, gdje će svaka biti posebno naznačena, uz to će za pojedinu aktivnost biti prikazane vrijeme izvođenja, te novčana sredstva koja su za pojedinu aktivnost potrebna kako bi se realizirala.
 
-![Slika 1. Planirane aktivnosti](https://imgur.com/a/W5tkTqV)
+![Slika 1. Planirane aktivnosti](https://imgur.com/PKbH3Hk)
 
 Kod našeg projekta imamo 6 glavnih procesa, a to su Planiranje projekta, Realizacija projekta, Modeliranje, Razvoj aplikacije, Izrada projektne dokumentacije, te Prezentacija projekta. Svaki proces ima svoje aktivnosti i podaktivnosti koje će se opisati na sljedećih nekoliko stranica.
 Na početku imamo BUStop koji sažima početni datum i završni datum cjelokupnog projekta, ukupno vrijeme i cijenu. Početak projekta predstavlja datum početka izrade istog.
